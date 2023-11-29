@@ -16,7 +16,7 @@ this means it should not be at the bottom of the page or hidden in menus.
 
 
 ***
-# Look around
+
 
 I checked out the repositories of Gita, Anna-Kyra, and Patrick
 
