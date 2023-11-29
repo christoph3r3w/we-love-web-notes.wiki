@@ -12,11 +12,8 @@ Also adding titles, aria labels, and roles to the main heading and landmarks of 
 Lastly, every website should have a clear button so that everyone can reach the accessibility settings.
 this means it should not be at the bottom of the page or hidden in menus.
 
-***
-# performance now 2023
 
-***
-# We ♥ Web met Yolijn van der Kolk 24-11-23
+
 
 ***
 # Look around
