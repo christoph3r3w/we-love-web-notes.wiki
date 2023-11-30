@@ -99,7 +99,7 @@ Her wiki : https://github.com/gitazeinstra/look-and-feel-corporate-identity
 
 
 # Anna-kyra
-
+Anna-Kyra is able to quickly create design concepts and I find it fascinating. She can choose colors and a general aesthetic for her works that is purposeful and intriguing. I think because of this most of the websites she created or she worked on always looked ready to use. especially the last one she was working on in the team for the corporate identity, it looks like a good internal tool for a company.
 
 
 ## HTML
