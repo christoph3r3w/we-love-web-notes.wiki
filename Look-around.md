@@ -89,11 +89,11 @@ And Apparently she is also good at naming her selectors
 ~~~
 
 
-> sources
+sources
 
-AOS : https://michalsnik.github.io/aos/
+> AOS : https://michalsnik.github.io/aos/
 
-Her wiki : https://github.com/gitazeinstra/look-and-feel-corporate-identity
+> Her wiki : https://github.com/gitazeinstra/look-and-feel-corporate-identity
 
 
 
@@ -101,12 +101,15 @@ Her wiki : https://github.com/gitazeinstra/look-and-feel-corporate-identity
 # Anna-kyra
 Anna-Kyra is able to quickly create design concepts and I find it fascinating. She can choose colors and a general aesthetic for her works that is purposeful and intriguing. I think because of this most of the websites she created or she worked on always looked ready to use. especially the last one she was working on in the team for the corporate identity, it looks like a good internal tool for a company.
 
+![Screenshot 2023-11-30 223843](https://github.com/christoph3r3w/we-love-web-notes/assets/144007933/d6c6b29c-704c-43ca-8a8f-b0a9c9e1b57b)
 
-## HTML
-## CSS
-## Javascript
+> sources : https://github.com/Anna-Kyra/look-and-feel-corporate-identity
 
-# Patrick
+
+# Ronaldo
+
+Something that Ronaldo does that I don't do is working inline, but I'm impressed. He does so in a way that it’s easy to navigate through by making sure everything has a title or description attach to it  . On the website it seems like there's a lot of components but it easy to link what is what by his descriptions, so pretty clear semantics.
+
 
 ## HTML
 ## CSS
@@ -118,8 +121,8 @@ Anna-Kyra is able to quickly create design concepts and I find it fascinating. S
 
 # personally 
 
-I would like to see people use nested selectors more since it's a really handy way to keep your code DRY.
-> for example : 
+I would like to see people use nested selectors more since it's a handy way to keep your code DRY.
+> example : 
 
 ~~~css .glass li{
 
