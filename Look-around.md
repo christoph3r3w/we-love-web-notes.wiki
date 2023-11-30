@@ -123,17 +123,6 @@ Something that Ronaldo does that I don't do is working inline, but I'm impressed
 
  ~~~
 
-~~~ html
-        <!-- === EXPERTISE === -->
-
-
-        <section class="expertise section" id="expertise">
-            <h2 class="section__title">Waarom b-rain</h2>
-
-
-            <div class="expertise__wrapper"> 
-~~~
-
 ~~~html
         <!-- === TEAM ON BIGGER SCREEN === -->
 
@@ -144,13 +133,7 @@ Something that Ronaldo does that I don't do is working inline, but I'm impressed
             <h2 class="team2__title">Regenton App</h2>
          <img src="bRain regenton App.png" alt="">
          
-        
-
-
-        
-         
-
-
+ 
         <!-- === CONTACT === -->
 
 
