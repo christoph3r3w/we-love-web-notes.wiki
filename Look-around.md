@@ -1,4 +1,4 @@
-I checked out the repositories of Gita, Anna-Kyra, and Patrick
+I checked out the repositories of Gita, Anna-Kyra, and Ronaldo
 
 # Gita
 
@@ -99,6 +99,7 @@ sources
 
 
 # Anna-kyra
+
 Anna-Kyra is able to quickly create design concepts and I find it fascinating. She can choose colors and a general aesthetic for her works that is purposeful and intriguing. I think because of this most of the websites she created or she worked on always looked ready to use. especially the last one she was working on in the team for the corporate identity, it looks like a good internal tool for a company.
 
 ![Screenshot 2023-11-30 223843](https://github.com/christoph3r3w/we-love-web-notes/assets/144007933/d6c6b29c-704c-43ca-8a8f-b0a9c9e1b57b)
@@ -108,12 +109,106 @@ Anna-Kyra is able to quickly create design concepts and I find it fascinating. S
 
 # Ronaldo
 
-Something that Ronaldo does that I don't do is working inline, but I'm impressed. He does so in a way that it’s easy to navigate through by making sure everything has a title or description attach to it  . On the website it seems like there's a lot of components but it easy to link what is what by his descriptions, so pretty clear semantics.
+Something that Ronaldo does that I don't do is working inline, but I'm impressed. He does so in a way that it’s easy to navigate through by making sure everything has a title or description attached to it. On the website it seems like there are a lot of components but it is easy to link what is what by his descriptions, so pretty clear semantics.
+
+> description example 
+
+~~~html
+    <!--=============== REMIXICONS ===============-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
 
 
-## HTML
-## CSS
-## Javascript
+    <!--=============== GOOGLE ICONS ===============-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+ ~~~
+
+~~~ html
+        <!-- === EXPERTISE === -->
+
+
+        <section class="expertise section" id="expertise">
+            <h2 class="section__title">Waarom b-rain</h2>
+
+
+            <div class="expertise__wrapper"> 
+~~~
+
+~~~html
+        <!-- === TEAM ON BIGGER SCREEN === -->
+
+
+        <section class="team2 discover" id="team2">
+
+
+            <h2 class="team2__title">Regenton App</h2>
+         <img src="bRain regenton App.png" alt="">
+         
+        
+
+
+        
+         
+
+
+        <!-- === CONTACT === -->
+
+
+        <section class="contact section" id="experience">
+            <div class="contact__container container grid">
+                <div class="contact__data">
+                    <h2 class="contact_text"> We houden van korte lijntjes, <br class="br1"> jij toch ook?<br>
+                        <br>Kom met ons in gesprek!<br> 
+~~~
+
+> inline example 
+
+~~~html
+            @media (max-width: 768px) {
+            .navbar__toggle {
+                display: flex;
+            }
+
+
+            .navbar__menu {
+                display: flexbox;
+                flex-direction: column;
+                position: absolute;
+                top: 60px; /* Adjust as needed */
+                left: 0;
+                background-color: #333;
+                z-index: 1;
+            }
+
+
+            .navbar__menu.active {
+                display: flex;
+            }
+
+
+            .navbar__item {
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="navbar__container">
+        <a href="#home" class="nav__logo"><img src="assets/img/logo_spatwater.png" alt="Logo"></a>
+        <div class="navbar__toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+            <li class="navbar__item"> display: flex;
+        }
+
+ ~~~
+
 
 
 * I find it interesting to see how they apply JavaScript to toggle between states since I look forward to do the same.
