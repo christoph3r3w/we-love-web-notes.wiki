@@ -2,9 +2,101 @@ I checked out the repositories of Gita, Anna-Kyra, and Patrick
 
 # Gita
 
-## HTML
-## CSS
-## Javascript
+I think Gita has a clear and concise way of constructing and documenting her work. She is skilled and capable of executing the bulk of code pretty fast. So I'm fascinated to see through her repositories how she translates her process clearly in her documentation.
+ 
+
+![Screenshot 2023-11-30 190056](https://github.com/christoph3r3w/we-love-web-notes/assets/144007933/90df4551-a935-41de-8afa-b93cc6338ade)
+> She uses videos to show her progress 
+
+> Wiki example : https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%9B%A0%EF%B8%8F-Bouwen
+
+Something that she does that I would like to do, is the integration of libraries and JavaScript. She seems comfortable with adding/integrating them to reach the results she desires
+~~~JavaScript
+AOS.init({
+    duration: 1200,
+})
+
+
+const navbar = document.querySelector('.navbar');
+const scrollBtn = document.querySelector('.scroll-up')
+
+
+window.addEventListener('scroll', function () {
+    const scrollTop = window.scrollY;
+
+
+    if (scrollTop > 60) { // You can adjust this value to determine when the navbar becomes sticky
+        navbar.classList.add('solid');
+        scrollBtn.style.display = "block";
+    } else {
+        navbar.classList.remove('solid');
+        scrollBtn.style.display = "none";
+    }
+});
+ ~~~
+
+And Apparently she is also good at naming her selectors
+
+~~~ css
+.footer-text a:nth-of-type(1) {
+    color: var(--darkblue);
+    font-weight: 600;
+}
+
+
+.footer-rights {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 8rem 0 8rem;
+}
+
+
+.footer-rights p,
+.footer-rights-links a{
+    color: var(--lightgrey);
+}
+
+
+.footer-rights-links a:nth-of-type(1) {
+    margin-right: 1rem;
+}
+
+
+/*scroll up button*/
+.scroll-up {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    font-size: 30px;
+    background-color: var(--green);
+    color: white;
+    border-radius: var(--round-corners);
+    transition: var(--color-transition);
+    text-decoration: none;
+    width: 3.5rem;
+    height: 3.5rem;
+    text-align: center;
+    padding: 9px;
+}
+
+
+.scroll-up:hover {
+    background-color: var(--darkblue);
+}
+
+~~~
+
+
+> sources
+
+AOS : https://michalsnik.github.io/aos/
+
+Her wiki : https://github.com/gitazeinstra/look-and-feel-corporate-identity
+
+
+
 
 # Anna-kyra
 
