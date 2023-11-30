@@ -2,7 +2,7 @@ I checked out the repositories of Gita, Anna-Kyra, and Ronaldo
 
 # Gita
 
-I think Gita has a clear and concise way of constructing and documenting her work. She is skilled and capable of executing the bulk of code pretty fast. So I'm fascinated to see through her repositories how she translates her process clearly in her documentation.
+Gita has a clear and concise way of constructing and documenting her work. She is skilled and capable of executing the bulk of code pretty fast. So I'm fascinated to see through her repositories how she translates her process clearly in her documentation.
  
 
 ![Screenshot 2023-11-30 190056](https://github.com/christoph3r3w/we-love-web-notes/assets/144007933/90df4551-a935-41de-8afa-b93cc6338ade)
@@ -35,7 +35,7 @@ window.addEventListener('scroll', function () {
 });
  ~~~
 
-And Apparently she is also good at naming her selectors
+And apparently she is also good at naming her selectors
 
 ~~~ css
 .footer-text a:nth-of-type(1) {
@@ -211,12 +211,14 @@ Something that Ronaldo does that I don't do is working inline, but I'm impressed
 
 
 
-* I find it interesting to see how they apply JavaScript to toggle between states since I look forward to do the same.
-* Also their code is way more visible than mine and I would like to adopt that style.
+
 
 # personally 
 
-I would like to see people use nested selectors more since it's a handy way to keep your code DRY.
+* I find it interesting to see how they apply JavaScript to toggle between states since I look forward to do the same.
+* Also their code is way more visible than mine and I would like to adopt that style.
+
+Also I would like to see people use nested selectors more since it's a handy way to keep your code DRY.
 > example : 
 
 ~~~css .glass li{
