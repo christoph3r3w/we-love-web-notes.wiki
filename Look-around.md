@@ -199,9 +199,9 @@ Something that Ronaldo does that I don't do is working inline, but I'm impressed
 # personally 
 
 * I find it interesting to see how they apply JavaScript to toggle between states since I look forward to do the same.
-* Also their code is way more visible than mine and I would like to adopt that style.
+* Also their code is way more accessible than mine. so I would like to adopt that style.
 
-Also I would like to see people use nested selectors more since it's a handy way to keep your code DRY.
+Also, I would like to see people use nested selectors more. since it's a handy way to keep your code DRY.
 > example : 
 
 ~~~css .glass li{
