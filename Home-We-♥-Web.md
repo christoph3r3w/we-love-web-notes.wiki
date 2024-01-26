@@ -1,1 +1,4 @@
-Welcome to the we-love-web-notes wiki!
+🖐🏿 Welcome to the wiki for note taking 
+
+> might make a website for this 
+
